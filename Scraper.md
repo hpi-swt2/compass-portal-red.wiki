@@ -1,5 +1,3 @@
-## TLDR
-
 The scraper parses data from a hash with `name` and `url` information. This hash will be pushed by the HPI Website server in a cronjob.
 
 ## How to run
