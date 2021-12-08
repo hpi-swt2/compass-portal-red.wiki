@@ -4,7 +4,7 @@ The scraper parses data from a hash with `name` and `url` information. This hash
 
 The scraper can be started by running the provided rake task: **`rake compass_scraper:scrape`**
 
-To see any effect, **your local `person_urls` table has to be filled with name and url pairs**. [Instructions here](https://gist.github.com/FranzSw/2cc4a90b647eb7967110beb3b43613f8#gistcomment-3986944).
+To see any effect, **your local `person_urls` table has to be filled with name and url pairs**. (ask sb. of team Datenkrake for the list)
 
 ## How it works
 
