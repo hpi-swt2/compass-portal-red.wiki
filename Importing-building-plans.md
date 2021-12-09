@@ -2,7 +2,7 @@ In case you have an image of a building plan, you will want to import it as poly
 For that, you can use JOSM and follow this tutorial (https://2020.foss4g-oceania.org/hubs/perth/assets/presos/Nimalika%20Fernando%20-%20Let%27s%20map%20indoors:%20starting%20indoor%20mapping%20with%20OSM.pdf)
 
 There is also a video explanation of the whole setup:
-
+https://youtu.be/Q4Fyd5DQZpA
 
 The output then looks like this:
 ``` xml
