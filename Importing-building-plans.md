@@ -1,3 +1,4 @@
+### Labeling
 In case you have an image of a building plan, you will want to import it as polygons with real-world coordinates.
 For that, you can use JOSM and follow this tutorial (https://2020.foss4g-oceania.org/hubs/perth/assets/presos/Nimalika%20Fernando%20-%20Let%27s%20map%20indoors:%20starting%20indoor%20mapping%20with%20OSM.pdf)
 
@@ -224,3 +225,11 @@ The output then looks like this:
   </trk>
 </gpx>
 ```
+
+### Exporting
+- After labeling you can export your points as .gpx file
+### Importing
+- Place your .gpx file in app/assets/data
+- Run `rails runner app/helpers/import_gpx.rb <file name>` from project folder (e.g. `rails runner app/helpers/import_gpx.rb importBuilding1.gpx`)
+- With the import script you can only import one building floor at a time (which must be labeled in one gpx file)
+- You can generate geojson from persisted data with `indoor#json` action and check the geojson on [geojson.io](https://geojson.io)
