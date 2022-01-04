@@ -9,7 +9,7 @@ To run the integration tests, you need to install chromedriver for Selenium to c
 
 ## Setup
 
-All these gems are specified in Gemfile, run `bundle install` from project folder
+The gems below are specified in Gemfile, run `bundle install` from project folder
 
 For running the test scenarios with browser automation the following gems are needed
 - rspec
