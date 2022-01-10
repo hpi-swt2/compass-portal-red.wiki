@@ -18,7 +18,7 @@ The output then looks like this:
     <tag k='entrance' v='yes' />
     <tag k='name' v='BackEntrance' />
   </node>
-  _other points_
+ {... other points}
   <way id='-101782' action='modify' visible='true'>
     <nd ref='-101755' />
     <nd ref='-101763' />
@@ -27,7 +27,7 @@ The output then looks like this:
     <tag k='indoor' v='room' />
     <tag k='name' v='ExampleRoom' />
   </way>
-  _other rooms_
+  {... other rooms}
 </osm>
 ```
 
