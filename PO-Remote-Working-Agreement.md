@@ -16,5 +16,5 @@ To improve our virtual collaboration, we decided on the following few points.
 - Responding to feedback requests ;D
 
 
-- Deploying to main and meeting Ralf at least every 2nd week, better once a week
+- Deploying to main and meeting Ralf at least once a sprint
 - Making sure that all POs have an idea of where the entire product is going
