@@ -1,4 +1,4 @@
-Short disclaimer: This Remote Working Agreement is only for the PO team and of no relevance to the other team red members.
+**Short disclaimer**: This Remote Working Agreement is only for the PO team and of no relevance to other team red members.
 
 ---
 
